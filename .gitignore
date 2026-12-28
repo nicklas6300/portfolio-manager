@@ -1,0 +1,3 @@
+data/holdings.csv
+.venv/
+data/prices_cache.csv
